@@ -1,0 +1,103 @@
+{
+  "title": "Proyectos",
+  "summary": {
+    "label": "Filtrar por estado",
+    "attention_one": "{{count}} te necesita",
+    "attention_other": "{{count}} te necesitan",
+    "working": "{{count}} en curso",
+    "all_one": "{{count}} sesión",
+    "all_other": "{{count}} sesiones"
+  },
+  "group": {
+    "label": "Agrupar por",
+    "repo": "Proyectos",
+    "folder": "Carpetas"
+  },
+  "range": {
+    "label": "Periodo",
+    "today": "Hoy",
+    "3d": "3 días",
+    "7d": "7 días",
+    "all": "Todo"
+  },
+  "list": {
+    "label": "Lista de proyectos",
+    "all": "Todos",
+    "allProjects": "Todos los proyectos",
+    "counts": "{{attention}} te necesitan, {{working}} en curso, {{total}} en total"
+  },
+  "filter": {
+    "search": "Buscar por nombre de sesión"
+  },
+  "state": {
+    "attention": "Espera tu respuesta",
+    "working": "En curso",
+    "idle": "En pausa",
+    "done": "Terminado",
+    "error": "Error"
+  },
+  "section": {
+    "today": "Hoy",
+    "yesterday": "Ayer",
+    "only": "Ver solo: {{name}}",
+    "more": "Ver {{count}} más"
+  },
+  "tree": {
+    "children": "{{done}}/{{total}} hijas",
+    "todo": "{{done}}/{{total}} tareas",
+    "agents_one": "{{count}} agente",
+    "agents_other": "{{count}} agentes",
+    "forked": "Bifurcada",
+    "archived": "Archivada",
+    "expand": "Desplegar",
+    "collapse": "Plegar"
+  },
+  "pr": {
+    "count_one": "{{count}} PR",
+    "count_other": "{{count}} PR",
+    "list": "Pull requests",
+    "open": "Abierto",
+    "merged": "Fusionado",
+    "closed": "Cerrado",
+    "draft": "Borrador"
+  },
+  "time": {
+    "now": "ahora",
+    "m": "{{n}} min",
+    "h": "{{n}} h",
+    "d": "{{n}} d"
+  },
+  "resize": {
+    "projects": "Ajustar el ancho de la columna de proyectos",
+    "list": "Ajustar el ancho de la lista de sesiones"
+  },
+  "panel": {
+    "label": "Sesión seleccionada",
+    "empty": "Elige una sesión para ver su salida.",
+    "missing": "Esta sesión no está en el periodo actual.",
+    "showAll": "Ver todo el periodo",
+    "back": "Volver",
+    "path": "Sesiones padre",
+    "children": "Sesiones hijas",
+    "childrenDone": "{{done}}/{{total}} terminadas",
+    "recap": "Resumen",
+    "more": "Ver más",
+    "less": "Ver menos",
+    "open": "Abrir la página de detalle",
+    "mode": "Vista de salida",
+    "answers": "Solo respuestas",
+    "full": "Completa",
+    "noOutput": "La salida no está cargada: la sesión queda fuera del rango de fechas importado."
+  },
+  "relationsUnavailable": "Este equipo no tiene datos de la app de escritorio de Claude, así que no se muestran las relaciones entre sesiones.",
+  "empty": {
+    "title": "No hay sesiones",
+    "description": "No hay sesiones en este periodo. Prueba uno más amplio.",
+    "filtered": "Ninguna sesión coincide con el filtro."
+  },
+  "loading": "Cargando",
+  "error": {
+    "title": "No se pudieron cargar los proyectos",
+    "retry": "Reintentar"
+  }
+}

@@ -1,0 +1,15 @@
+(version 1)
+(allow default)
+; chi ghi vao thu muc du lieu rieng
+(deny file-write*)
+(allow file-write* (subpath (param "DATA")) (literal "/dev/null") (literal "/dev/tty") (literal "/dev/dtracehelper"))
+; chi mang noi bo may
+(deny network*)
+(allow network-bind network-inbound (local ip "localhost:*"))
+(allow network-outbound (remote ip "localhost:*"))
+; khong doc noi chua khoa
+(deny file-read* (subpath (param "SSH")) (subpath (param "GH")) (literal (param "CJSON")) (literal (param "STASH")))
+; ps can quyen rieng de biet phien nao con song
+(allow process-exec (with no-sandbox) (literal "/bin/ps"))
+; khong chep transcript sang kho rieng
+(deny file-write* (subpath (string-append (param "DATA") "/transcripts")))

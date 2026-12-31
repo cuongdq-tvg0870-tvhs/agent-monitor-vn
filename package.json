@@ -1,0 +1,81 @@
+{
+  "name": "agent-monitor",
+  "version": "2.5.1",
+  "bin": {
+    "ccam": "bin/ccam.js"
+  },
+  "description": "Local dashboard for tracking Claude Code, Cursor, and Codex agent activity",
+  "private": true,
+  "type": "commonjs",
+  "main": "server/index.js",
+  "files": [
+    "server",
+    "scripts",
+    "cli",
+    "bin",
+    "statusline",
+    "local",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "agent",
+    "dashboard",
+    "monitoring"
+  ],
+  "scripts": {
+    "setup": "node scripts/run-npm.js ci --ignore-scripts && node scripts/run-npm.js rebuild better-sqlite3 && node scripts/run-npm.js --prefix client ci --ignore-scripts && npm run build",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js",
+    "start:safe": "bash local/chay.sh",
+    "dev": "node scripts/dev.js",
+    "dev:raw": "concurrently -n server,client -c blue,green \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node scripts/dev-server.js",
+    "dev:client": "cd client && npm run dev",
+    "install-hooks": "node scripts/install-hooks.js",
+    "uninstall-hooks": "node scripts/uninstall-hooks.js",
+    "install-cursor-hooks": "node scripts/install-cursor-hooks.js",
+    "seed": "node scripts/seed.js",
+    "import-history": "node scripts/import-history.js",
+    "reconcile-tokens": "node scripts/import-history.js --reconcile-tokens",
+    "clear-data": "node scripts/clear-data.js",
+    "test": "node --test server/__tests__/*.test.js && cd client && npm test",
+    "test:server": "node --test server/__tests__/*.test.js",
+    "test:snapshots": "node --test server/__tests__/snapshot-store.test.js server/__tests__/snapshot-retention.test.js",
+    "test:client": "cd client && npm test",
+    "typecheck:client": "npm --prefix client run typecheck",
+    "verify": "npm run format:check && npm run typecheck:client && npm run test:server && npm run test:client",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "openapi:yaml": "node scripts/generate-openapi-yaml.js"
+  },
+  "dependencies": {
+    "adm-zip": "0.6.3",
+    "better-sqlite3": "^12.0.0",
+    "commander": "^14.0.3",
+    "cors": "^2.8.5",
+    "cross-spawn": "^7.0.6",
+    "express": "4.22.3",
+    "multer": "2.5.0",
+    "redoc": "^2.5.3",
+    "swagger-ui-express": "^5.0.1",
+    "tar": "8.2.3",
+    "uuid": "11.1.1",
+    "web-push": "^3.6.7",
+    "ws": "8.23.4"
+  },
+  "overrides": {
+    "js-yaml": "4.3.3"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "js-yaml": "4.3.3",
+    "prettier": "^3.8.1"
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  }
+}

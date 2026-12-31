@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "label": "Navegación principal",
+    "sessions": "Sesiones",
+    "projects": "Proyectos",
+    "more": "Más"
+  },
+  "search": {
+    "open": "Buscar sesiones",
+    "close": "Cerrar búsqueda"
+  },
+  "list": {
+    "nothing": "Ninguna sesión te está esperando."
+  },
+  "chat": {
+    "action": "Escribir",
+    "label": "Escribir a la sesión: {{title}}",
+    "title": "Abrir esta sesión en Claude para escribirle",
+    "off": "Para escribir desde aquí, activa Remote Control para esta sesión en la app Claude de tu Mac."
+  },
+  "answer": {
+    "question": "Te está esperando",
+    "latest": "Última respuesta",
+    "sent": "Escribiste, aún sin respuesta",
+    "earlier": "Antes",
+    "older": "Cargar mensajes anteriores",
+    "loadingOlder": "Cargando mensajes anteriores",
+    "loading": "Cargando la conversación",
+    "failed": "No se pudo cargar esta sesión.",
+    "new": "Mensajes nuevos",
+    "parent": "Parte de: {{title}}",
+    "short": "Respuestas"
+  },
+  "stale": {
+    "offline": "Sin conexión. Datos de las {{time}}",
+    "failed": "No se pudo actualizar ({{error}}). Datos de las {{time}}",
+    "working": "En ejecución a las {{time}}",
+    "retry": "Reintentar"
+  },
+  "offline": {
+    "title": "No se puede conectar con tu ordenador",
+    "check": "Comprueba tres cosas:",
+    "awake": "El Mac está encendido y activo",
+    "running": "Agent Monitor está en marcha en el Mac",
+    "tailscale": "Tailscale está activo en el Mac y en el teléfono",
+    "auto": "La página se carga sola en cuanto haya conexión."
+  },
+  "unpaired": {
+    "text": "Este teléfono ya no está vinculado al ordenador. Crea un código nuevo en el Mac e introdúcelo.",
+    "action": "Introducir código"
+  },
+  "install": {
+    "title": "Pon Agent Monitor en la pantalla de inicio",
+    "ios1": "Toca el botón Compartir del navegador",
+    "ios2": "Elige Añadir a pantalla de inicio",
+    "action": "Instalar app",
+    "again": "La app instalada puede volver a pedir un código. En ese caso, crea uno nuevo en el Mac e introdúcelo.",
+    "close": "Cerrar la guía de instalación"
+  },
+  "more": {
+    "pages": "Otras páginas",
+    "connection": "Conexión",
+    "connecting": "Conectando con el ordenador",
+    "connected": "Conectado, actualizado a las {{time}}"
+  },
+  "device": {
+    "name": "Este dispositivo",
+    "expires": "Caduca",
+    "failed": "No se pudieron leer los datos del dispositivo.",
+    "unpair": "Desconectar este dispositivo",
+    "confirm": "¿Desconectar este dispositivo? Para volver necesitarás un código nuevo del Mac.",
+    "keep": "Mantener",
+    "disconnect": "Desconectar",
+    "unpairFailed": "No se pudo desconectar. Comprueba la conexión e inténtalo de nuevo."
+  },
+  "pair": {
+    "open": "Abrir en el teléfono",
+    "close": "Cerrar",
+    "qr": "Código QR para conectar un teléfono",
+    "code": "O escribe el código",
+    "creating": "Creando el código",
+    "expired": "El código ha caducado. Crea uno nuevo para continuar.",
+    "failed": "No se pudo crear el código. Inténtalo de nuevo.",
+    "newCode": "Código nuevo",
+    "left": "Quedan {{time}}",
+    "step1": "Activa Tailscale en el teléfono, con la misma cuenta que este ordenador.",
+    "step2": "Abre la Cámara, escanea el código y toca el enlace.",
+    "step3": "En el iPhone: Compartir y luego Añadir a pantalla de inicio.",
+    "step4": "Abre la app instalada. Si pide un código, pulsa Código nuevo aquí e introdúcelo.",
+    "done": "{{name}} está conectado",
+    "doneHint": "Ya puedes añadir la página a la pantalla de inicio. La app instalada puede volver a pedir un código; crea uno nuevo aquí.",
+    "statusFailed": "No se pudo leer el estado del servidor."
+  },
+  "setup": {
+    "off": "La vista en el teléfono está desactivada",
+    "noAddress": "Está activada, pero aún no hay dirección para el teléfono",
+    "intro": "Ejecuta lo siguiente en la carpeta de Agent Monitor de este ordenador.",
+    "start": "Detén Agent Monitor y vuelve a iniciarlo con el puerto del teléfono:",
+    "address": "Crea una dirección privada en tu red de Tailscale:"
+  },
+  "devices": {
+    "title": "Dispositivos conectados",
+    "seen": "Última vez {{time}}",
+    "until": "Caduca {{date}}",
+    "removeName": "Desconectar {{name}}",
+    "failed": "No se pudo desconectar el dispositivo. Inténtalo de nuevo."
+  },
+  "keys": {
+    "move": "moverse",
+    "search": "buscar",
+    "clear": "quitar filtros"
+  }
+}

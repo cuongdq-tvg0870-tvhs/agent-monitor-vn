@@ -1,0 +1,103 @@
+{
+  "title": "Projects",
+  "summary": {
+    "label": "Filter by status",
+    "attention_one": "{{count}} needs you",
+    "attention_other": "{{count}} need you",
+    "working": "{{count}} running",
+    "all_one": "{{count}} session",
+    "all_other": "{{count}} sessions"
+  },
+  "group": {
+    "label": "Group by",
+    "repo": "Projects",
+    "folder": "Folders"
+  },
+  "range": {
+    "label": "Time range",
+    "today": "Today",
+    "3d": "3 days",
+    "7d": "7 days",
+    "all": "All"
+  },
+  "list": {
+    "label": "Project list",
+    "all": "All",
+    "allProjects": "All projects",
+    "counts": "{{attention}} need you, {{working}} running, {{total}} total"
+  },
+  "filter": {
+    "search": "Search by session name"
+  },
+  "state": {
+    "attention": "Needs your answer",
+    "working": "Running",
+    "idle": "Idle",
+    "done": "Done",
+    "error": "Error"
+  },
+  "section": {
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "only": "Show only: {{name}}",
+    "more": "Show {{count}} more"
+  },
+  "tree": {
+    "children": "{{done}}/{{total}} children",
+    "todo": "{{done}}/{{total}} tasks",
+    "agents_one": "{{count}} agent",
+    "agents_other": "{{count}} agents",
+    "forked": "Forked",
+    "archived": "Archived",
+    "expand": "Expand",
+    "collapse": "Collapse"
+  },
+  "pr": {
+    "count_one": "{{count}} PR",
+    "count_other": "{{count}} PRs",
+    "list": "Pull requests",
+    "open": "Open",
+    "merged": "Merged",
+    "closed": "Closed",
+    "draft": "Draft"
+  },
+  "time": {
+    "now": "now",
+    "m": "{{n}}m",
+    "h": "{{n}}h",
+    "d": "{{n}}d"
+  },
+  "resize": {
+    "projects": "Resize the project column",
+    "list": "Resize the session list"
+  },
+  "panel": {
+    "label": "Selected session",
+    "empty": "Select a session to read its output.",
+    "missing": "This session is not in the current time range.",
+    "showAll": "Show all time",
+    "back": "Back",
+    "path": "Parent sessions",
+    "children": "Child sessions",
+    "childrenDone": "{{done}}/{{total}} done",
+    "recap": "Recap",
+    "more": "Show more",
+    "less": "Show less",
+    "open": "Open detail page",
+    "mode": "Output view",
+    "answers": "Answers only",
+    "full": "Full",
+    "noOutput": "Output has not been loaded: this session is outside the imported date range."
+  },
+  "relationsUnavailable": "No Claude desktop app data on this machine, so parent and child links are not shown.",
+  "empty": {
+    "title": "No sessions",
+    "description": "No sessions in this time range. Try a wider one.",
+    "filtered": "No session matches the filter."
+  },
+  "loading": "Loading",
+  "error": {
+    "title": "Could not load projects",
+    "retry": "Retry"
+  }
+}

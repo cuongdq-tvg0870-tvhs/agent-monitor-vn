@@ -1,0 +1,103 @@
+{
+  "title": "项目",
+  "summary": {
+    "label": "按状态筛选",
+    "attention_one": "{{count}} 个需要你",
+    "attention_other": "{{count}} 个需要你",
+    "working": "{{count}} 个运行中",
+    "all_one": "{{count}} 个会话",
+    "all_other": "{{count}} 个会话"
+  },
+  "group": {
+    "label": "分组方式",
+    "repo": "项目",
+    "folder": "文件夹"
+  },
+  "range": {
+    "label": "时间范围",
+    "today": "今天",
+    "3d": "3 天",
+    "7d": "7 天",
+    "all": "全部"
+  },
+  "list": {
+    "label": "项目列表",
+    "all": "全部",
+    "allProjects": "所有项目",
+    "counts": "{{attention}} 个需要你，{{working}} 个运行中，共 {{total}} 个"
+  },
+  "filter": {
+    "search": "按会话名称搜索"
+  },
+  "state": {
+    "attention": "等你回答",
+    "working": "运行中",
+    "idle": "空闲",
+    "done": "已完成",
+    "error": "出错"
+  },
+  "section": {
+    "today": "今天",
+    "yesterday": "昨天",
+    "only": "仅显示：{{name}}",
+    "more": "再显示 {{count}} 个"
+  },
+  "tree": {
+    "children": "{{done}}/{{total}} 子会话",
+    "todo": "{{done}}/{{total}} 任务",
+    "agents_one": "{{count}} 个 Agent",
+    "agents_other": "{{count}} 个 Agent",
+    "forked": "分支",
+    "archived": "已归档",
+    "expand": "展开",
+    "collapse": "收起"
+  },
+  "pr": {
+    "count_one": "{{count}} 个 PR",
+    "count_other": "{{count}} 个 PR",
+    "list": "PR 列表",
+    "open": "开启",
+    "merged": "已合并",
+    "closed": "已关闭",
+    "draft": "草稿"
+  },
+  "time": {
+    "now": "刚刚",
+    "m": "{{n}} 分钟",
+    "h": "{{n}} 小时",
+    "d": "{{n}} 天"
+  },
+  "resize": {
+    "projects": "调整项目列宽度",
+    "list": "调整会话列表宽度"
+  },
+  "panel": {
+    "label": "所选会话",
+    "empty": "选择会话以查看输出。",
+    "missing": "该会话不在当前时间范围内。",
+    "showAll": "显示全部时间",
+    "back": "返回",
+    "path": "父级会话",
+    "children": "子会话",
+    "childrenDone": "{{done}}/{{total}} 已完成",
+    "recap": "摘要",
+    "more": "展开",
+    "less": "收起",
+    "open": "打开详情页",
+    "mode": "输出视图",
+    "answers": "仅回复",
+    "full": "完整",
+    "noOutput": "输出尚未加载：该会话不在导入的日期范围内。"
+  },
+  "relationsUnavailable": "本机没有 Claude 桌面应用数据，因此无法显示会话的父子关系。",
+  "empty": {
+    "title": "暂无会话",
+    "description": "此时间范围内没有会话，请扩大范围。",
+    "filtered": "没有符合筛选条件的会话。"
+  },
+  "loading": "加载中",
+  "error": {
+    "title": "无法加载项目",
+    "retry": "重试"
+  }
+}

@@ -1,0 +1,35 @@
+/* Reading sizes on a phone. The conversation components are shared with the desktop panel, which
+   uses 14px text; here the same text is 16px and code stays a step smaller. */
+.phone-reading .text-sm {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.phone-reading .text-xs {
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+.phone-reading pre,
+.phone-reading code {
+  font-size: 0.8125rem;
+}
+
+.phone-scroll {
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* No double-tap zoom delay and no grey flash; pressed states are drawn by the controls. */
+.phone-ui a,
+.phone-ui button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.phone-reading .h-10 {
+  height: 2.75rem;
+}
+.phone-reading .min-h-10,
+.phone-reading .group\/code button {
+  min-height: 2.75rem;
+}

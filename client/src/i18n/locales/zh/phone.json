@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "label": "主导航",
+    "sessions": "会话",
+    "projects": "项目",
+    "more": "更多"
+  },
+  "search": {
+    "open": "搜索会话",
+    "close": "关闭搜索"
+  },
+  "list": {
+    "nothing": "没有会话在等你。"
+  },
+  "chat": {
+    "action": "发消息",
+    "label": "给会话发消息：{{title}}",
+    "title": "在 Claude 中打开此会话并发消息",
+    "off": "如需在此发消息，请在 Mac 的 Claude 应用中为此会话开启 Remote Control。"
+  },
+  "answer": {
+    "question": "正在等你",
+    "latest": "最新回答",
+    "sent": "你刚发送，尚无回答",
+    "earlier": "更早",
+    "older": "加载更早的消息",
+    "loadingOlder": "正在加载更早的消息",
+    "loading": "正在加载对话",
+    "failed": "无法加载此会话。",
+    "new": "有新消息",
+    "parent": "所属会话：{{title}}",
+    "short": "仅回答"
+  },
+  "stale": {
+    "offline": "连接已断开。数据截至 {{time}}",
+    "failed": "无法刷新（{{error}}）。数据截至 {{time}}",
+    "working": "{{time}} 时正在运行",
+    "retry": "重试"
+  },
+  "offline": {
+    "title": "无法连接到你的电脑",
+    "check": "请检查三件事：",
+    "awake": "Mac 已开机且未休眠",
+    "running": "Mac 上的 Agent Monitor 正在运行",
+    "tailscale": "Mac 和手机上的 Tailscale 都已开启",
+    "auto": "连接恢复后页面会自动加载。"
+  },
+  "unpaired": {
+    "text": "此手机已不再与电脑配对。请在 Mac 上生成新代码并重新输入。",
+    "action": "输入代码"
+  },
+  "install": {
+    "title": "将 Agent Monitor 添加到主屏幕",
+    "ios1": "点按浏览器的分享按钮",
+    "ios2": "选择“添加到主屏幕”",
+    "action": "安装应用",
+    "again": "安装后的应用可能再次要求输入代码。届时请在 Mac 上生成新代码并输入。",
+    "close": "关闭安装指南"
+  },
+  "more": {
+    "pages": "其他页面",
+    "connection": "连接",
+    "connecting": "正在连接电脑",
+    "connected": "已连接，更新于 {{time}}"
+  },
+  "device": {
+    "name": "此设备",
+    "expires": "到期",
+    "failed": "无法读取设备信息。",
+    "unpair": "断开此设备",
+    "confirm": "断开此设备？再次查看需要在 Mac 上获取新代码。",
+    "keep": "保留",
+    "disconnect": "断开",
+    "unpairFailed": "无法断开。请检查连接后重试。"
+  },
+  "pair": {
+    "open": "在手机上打开",
+    "close": "关闭",
+    "qr": "用于连接手机的二维码",
+    "code": "或输入代码",
+    "creating": "正在生成代码",
+    "expired": "代码已过期，请生成新代码。",
+    "failed": "无法生成代码，请重试。",
+    "newCode": "生成新代码",
+    "left": "剩余 {{time}}",
+    "step1": "在手机上开启 Tailscale，使用与此电脑相同的账户。",
+    "step2": "打开相机扫描二维码，然后点按链接。",
+    "step3": "在 iPhone 上：分享，然后“添加到主屏幕”。",
+    "step4": "打开已安装的应用。如果要求输入代码，请在此点击“生成新代码”并输入。",
+    "done": "{{name}} 已连接",
+    "doneHint": "现在可以将页面添加到主屏幕。安装后的应用可能再次要求代码，届时请在此生成新代码。",
+    "statusFailed": "无法从服务器读取状态。"
+  },
+  "setup": {
+    "off": "手机查看尚未开启",
+    "noAddress": "已开启，但手机还没有可用地址",
+    "intro": "在此电脑的 Agent Monitor 文件夹中运行以下命令。",
+    "start": "停止 Agent Monitor，然后启用手机端口重新启动：",
+    "address": "在你的 Tailscale 网络中创建私有地址："
+  },
+  "devices": {
+    "title": "已连接的设备",
+    "seen": "上次查看 {{time}}",
+    "until": "{{date}} 到期",
+    "removeName": "断开 {{name}}",
+    "failed": "无法断开设备，请重试。"
+  },
+  "keys": {
+    "move": "切换会话",
+    "search": "搜索",
+    "clear": "清除筛选"
+  }
+}

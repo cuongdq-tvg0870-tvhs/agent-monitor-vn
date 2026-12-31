@@ -1,0 +1,103 @@
+{
+  "title": "프로젝트",
+  "summary": {
+    "label": "상태로 필터",
+    "attention_one": "{{count}}개 확인 필요",
+    "attention_other": "{{count}}개 확인 필요",
+    "working": "{{count}}개 실행 중",
+    "all_one": "세션 {{count}}개",
+    "all_other": "세션 {{count}}개"
+  },
+  "group": {
+    "label": "그룹 기준",
+    "repo": "프로젝트",
+    "folder": "폴더"
+  },
+  "range": {
+    "label": "기간",
+    "today": "오늘",
+    "3d": "3일",
+    "7d": "7일",
+    "all": "전체"
+  },
+  "list": {
+    "label": "프로젝트 목록",
+    "all": "전체",
+    "allProjects": "모든 프로젝트",
+    "counts": "확인 필요 {{attention}}, 실행 중 {{working}}, 전체 {{total}}"
+  },
+  "filter": {
+    "search": "세션 이름 검색"
+  },
+  "state": {
+    "attention": "답변 필요",
+    "working": "실행 중",
+    "idle": "대기 중",
+    "done": "완료",
+    "error": "오류"
+  },
+  "section": {
+    "today": "오늘",
+    "yesterday": "어제",
+    "only": "이것만 보기: {{name}}",
+    "more": "{{count}}개 더 보기"
+  },
+  "tree": {
+    "children": "하위 {{done}}/{{total}}",
+    "todo": "할 일 {{done}}/{{total}}",
+    "agents_one": "Agent {{count}}개",
+    "agents_other": "Agent {{count}}개",
+    "forked": "분기됨",
+    "archived": "보관됨",
+    "expand": "펼치기",
+    "collapse": "접기"
+  },
+  "pr": {
+    "count_one": "PR {{count}}개",
+    "count_other": "PR {{count}}개",
+    "list": "PR 목록",
+    "open": "열림",
+    "merged": "병합됨",
+    "closed": "닫힘",
+    "draft": "초안"
+  },
+  "time": {
+    "now": "방금",
+    "m": "{{n}}분",
+    "h": "{{n}}시간",
+    "d": "{{n}}일"
+  },
+  "resize": {
+    "projects": "프로젝트 열 너비 조절",
+    "list": "세션 목록 너비 조절"
+  },
+  "panel": {
+    "label": "선택한 세션",
+    "empty": "출력을 보려면 세션을 선택하세요.",
+    "missing": "이 세션은 현재 기간에 없습니다.",
+    "showAll": "전체 기간 보기",
+    "back": "뒤로",
+    "path": "상위 세션",
+    "children": "하위 세션",
+    "childrenDone": "{{done}}/{{total}} 완료",
+    "recap": "요약",
+    "more": "더 보기",
+    "less": "접기",
+    "open": "상세 페이지 열기",
+    "mode": "출력 보기 방식",
+    "answers": "답변만",
+    "full": "전체",
+    "noOutput": "가져온 날짜 범위를 벗어난 세션이라 출력이 아직 로드되지 않았습니다."
+  },
+  "relationsUnavailable": "이 컴퓨터에는 Claude 데스크톱 앱 데이터가 없어 세션의 부모-자식 관계를 표시할 수 없습니다.",
+  "empty": {
+    "title": "세션 없음",
+    "description": "이 기간에는 세션이 없습니다. 더 넓은 기간을 선택하세요.",
+    "filtered": "필터에 맞는 세션이 없습니다."
+  },
+  "loading": "불러오는 중",
+  "error": {
+    "title": "프로젝트를 불러오지 못했습니다",
+    "retry": "다시 시도"
+  }
+}

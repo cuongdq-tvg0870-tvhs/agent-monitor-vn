@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "label": "Main navigation",
+    "sessions": "Sessions",
+    "projects": "Projects",
+    "more": "More"
+  },
+  "search": {
+    "open": "Search sessions",
+    "close": "Close search"
+  },
+  "list": {
+    "nothing": "No session is waiting for you."
+  },
+  "chat": {
+    "action": "Message",
+    "label": "Message session: {{title}}",
+    "title": "Open this session in Claude to write to it",
+    "off": "To write from here, turn on Remote Control for this session in the Claude app on your Mac."
+  },
+  "answer": {
+    "question": "Waiting for you",
+    "latest": "Latest answer",
+    "sent": "You wrote, no answer yet",
+    "earlier": "Earlier",
+    "older": "Load older messages",
+    "loadingOlder": "Loading older messages",
+    "loading": "Loading the conversation",
+    "failed": "Could not load this session.",
+    "new": "New messages",
+    "parent": "Part of: {{title}}",
+    "short": "Answers"
+  },
+  "stale": {
+    "offline": "Connection lost. Data from {{time}}",
+    "failed": "Could not refresh ({{error}}). Data from {{time}}",
+    "working": "Running at {{time}}",
+    "retry": "Retry"
+  },
+  "offline": {
+    "title": "Cannot reach your computer",
+    "check": "Three things to check:",
+    "awake": "The Mac is on and awake",
+    "running": "Agent Monitor is running on the Mac",
+    "tailscale": "Tailscale is on, on both the Mac and the phone",
+    "auto": "The page loads by itself once it can connect."
+  },
+  "unpaired": {
+    "text": "This phone is no longer connected to the computer. Create a new code on the Mac and enter it.",
+    "action": "Enter a code"
+  },
+  "install": {
+    "title": "Put Agent Monitor on your home screen",
+    "ios1": "Tap the browser's Share button",
+    "ios2": "Choose Add to Home Screen",
+    "action": "Install app",
+    "again": "The installed app may ask for a code again. If so, create a new one on the Mac and enter it.",
+    "close": "Close the install guide"
+  },
+  "more": {
+    "pages": "Other pages",
+    "connection": "Connection",
+    "connecting": "Connecting to the computer",
+    "connected": "Connected, updated at {{time}}"
+  },
+  "device": {
+    "name": "This device",
+    "expires": "Expires",
+    "failed": "Could not read the device details.",
+    "unpair": "Disconnect this device",
+    "confirm": "Disconnect this device? To come back you will need a new code from the Mac.",
+    "keep": "Keep",
+    "disconnect": "Disconnect",
+    "unpairFailed": "Could not disconnect. Check the connection and try again."
+  },
+  "pair": {
+    "open": "Open on phone",
+    "close": "Close",
+    "qr": "QR code to connect a phone",
+    "code": "Or type the code",
+    "creating": "Creating a code",
+    "expired": "This code has expired. Create a new one to continue.",
+    "failed": "Could not create a code. Try again.",
+    "newCode": "New code",
+    "left": "{{time}} left",
+    "step1": "Turn on Tailscale on the phone, with the same account as this computer.",
+    "step2": "Open the Camera, scan the code and tap the link.",
+    "step3": "On iPhone: Share, then Add to Home Screen.",
+    "step4": "Open the installed app. If it asks for a code, press New code here and type it in.",
+    "done": "{{name}} is connected",
+    "doneHint": "You can now add the page to the home screen. The installed app may ask for a code again; create a new one here.",
+    "statusFailed": "Could not read the status from the server."
+  },
+  "setup": {
+    "off": "Phone view is off",
+    "noAddress": "It is on, but there is no address for the phone yet",
+    "intro": "Run the following in the Agent Monitor folder on this computer.",
+    "start": "Stop Agent Monitor, then start it again with the phone port:",
+    "address": "Create a private address in your Tailscale network:"
+  },
+  "devices": {
+    "title": "Connected devices",
+    "seen": "Last seen {{time}}",
+    "until": "Expires {{date}}",
+    "removeName": "Disconnect {{name}}",
+    "failed": "Could not disconnect the device. Try again."
+  },
+  "keys": {
+    "move": "move",
+    "search": "search",
+    "clear": "clear filters"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "title": "Dự án",
+  "summary": {
+    "label": "Lọc theo trạng thái",
+    "attention_one": "{{count}} cần bạn",
+    "attention_other": "{{count}} cần bạn",
+    "working": "{{count}} đang chạy",
+    "all_one": "{{count}} phiên",
+    "all_other": "{{count}} phiên"
+  },
+  "group": {
+    "label": "Nhóm theo",
+    "repo": "Dự án",
+    "folder": "Thư mục"
+  },
+  "range": {
+    "label": "Khoảng thời gian",
+    "today": "Hôm nay",
+    "3d": "3 ngày",
+    "7d": "7 ngày",
+    "all": "Tất cả"
+  },
+  "list": {
+    "label": "Danh sách dự án",
+    "all": "Tất cả",
+    "allProjects": "Tất cả dự án",
+    "counts": "{{attention}} cần bạn, {{working}} đang chạy, {{total}} tổng"
+  },
+  "filter": {
+    "search": "Tìm theo tên phiên"
+  },
+  "state": {
+    "attention": "Cần bạn trả lời",
+    "working": "Đang chạy",
+    "idle": "Đang nghỉ",
+    "done": "Đã xong",
+    "error": "Lỗi"
+  },
+  "section": {
+    "today": "Hôm nay",
+    "yesterday": "Hôm qua",
+    "only": "Chỉ xem: {{name}}",
+    "more": "Xem thêm {{count}}"
+  },
+  "tree": {
+    "children": "{{done}}/{{total}} phiên con",
+    "todo": "{{done}}/{{total}} việc",
+    "agents_one": "{{count}} agent",
+    "agents_other": "{{count}} agent",
+    "forked": "Rẽ nhánh",
+    "archived": "Đã lưu trữ",
+    "expand": "Mở",
+    "collapse": "Gập"
+  },
+  "pr": {
+    "count_one": "{{count}} PR",
+    "count_other": "{{count}} PR",
+    "list": "Danh sách PR",
+    "open": "Đang mở",
+    "merged": "Đã gộp",
+    "closed": "Đã đóng",
+    "draft": "Bản nháp"
+  },
+  "time": {
+    "now": "vừa xong",
+    "m": "{{n}} phút",
+    "h": "{{n}} giờ",
+    "d": "{{n}} ngày"
+  },
+  "resize": {
+    "projects": "Đổi độ rộng cột dự án",
+    "list": "Đổi độ rộng danh sách phiên"
+  },
+  "panel": {
+    "label": "Phiên đang chọn",
+    "empty": "Chọn một phiên để xem output.",
+    "missing": "Phiên này không nằm trong khoảng thời gian đang lọc.",
+    "showAll": "Xem tất cả thời gian",
+    "back": "Quay lại",
+    "path": "Phiên cha",
+    "children": "Phiên con",
+    "childrenDone": "{{done}}/{{total}} đã xong",
+    "recap": "Tóm tắt",
+    "more": "Xem thêm",
+    "less": "Thu gọn",
+    "open": "Mở trang chi tiết",
+    "mode": "Cách xem output",
+    "answers": "Chỉ câu trả lời",
+    "full": "Đầy đủ",
+    "noOutput": "Output chưa được nạp vì phiên này nằm ngoài khoảng ngày nạp dữ liệu."
+  },
+  "relationsUnavailable": "Máy này không có dữ liệu app Claude desktop nên chưa hiện được quan hệ cha con giữa các phiên.",
+  "empty": {
+    "title": "Chưa có phiên nào",
+    "description": "Không có phiên trong khoảng thời gian này. Thử chọn khoảng rộng hơn.",
+    "filtered": "Không có phiên nào khớp bộ lọc."
+  },
+  "loading": "Đang tải",
+  "error": {
+    "title": "Không tải được danh sách dự án",
+    "retry": "Thử lại"
+  }
+}

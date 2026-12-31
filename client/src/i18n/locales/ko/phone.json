@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "label": "기본 탐색",
+    "sessions": "세션",
+    "projects": "프로젝트",
+    "more": "더보기"
+  },
+  "search": {
+    "open": "세션 검색",
+    "close": "검색 닫기"
+  },
+  "list": {
+    "nothing": "답변을 기다리는 세션이 없습니다."
+  },
+  "chat": {
+    "action": "메시지 보내기",
+    "label": "세션에 메시지 보내기: {{title}}",
+    "title": "Claude에서 이 세션을 열어 메시지 보내기",
+    "off": "여기서 메시지를 보내려면 Mac의 Claude 앱에서 이 세션의 Remote Control을 켜세요."
+  },
+  "answer": {
+    "question": "답변 대기 중",
+    "latest": "최신 답변",
+    "sent": "보낸 메시지, 아직 답변 없음",
+    "earlier": "이전 내용",
+    "older": "이전 메시지 더 불러오기",
+    "loadingOlder": "이전 메시지 불러오는 중",
+    "loading": "대화 불러오는 중",
+    "failed": "이 세션을 불러오지 못했습니다.",
+    "new": "새 메시지",
+    "parent": "상위 세션: {{title}}",
+    "short": "답변만"
+  },
+  "stale": {
+    "offline": "연결 끊김. {{time}} 기준 데이터",
+    "failed": "새로 고치지 못했습니다({{error}}). {{time}} 기준 데이터",
+    "working": "{{time}}에 실행 중이었음",
+    "retry": "다시 시도"
+  },
+  "offline": {
+    "title": "컴퓨터에 연결할 수 없음",
+    "check": "세 가지를 확인하세요:",
+    "awake": "Mac이 켜져 있고 잠자기 상태가 아님",
+    "running": "Mac에서 Agent Monitor가 실행 중",
+    "tailscale": "Mac과 휴대전화 모두에서 Tailscale이 켜져 있음",
+    "auto": "연결되면 자동으로 불러옵니다."
+  },
+  "unpaired": {
+    "text": "이 휴대전화는 더 이상 컴퓨터와 연결되어 있지 않습니다. Mac에서 새 코드를 만들어 입력하세요.",
+    "action": "코드 입력"
+  },
+  "install": {
+    "title": "홈 화면에 Agent Monitor 추가",
+    "ios1": "브라우저의 공유 버튼을 누르세요",
+    "ios2": "홈 화면에 추가를 선택하세요",
+    "action": "앱 설치",
+    "again": "설치한 앱이 코드를 다시 요청할 수 있습니다. 그러면 Mac에서 새 코드를 만들어 입력하세요.",
+    "close": "설치 안내 닫기"
+  },
+  "more": {
+    "pages": "다른 페이지",
+    "connection": "연결",
+    "connecting": "컴퓨터에 연결 중",
+    "connected": "연결됨, {{time}} 업데이트"
+  },
+  "device": {
+    "name": "이 기기",
+    "expires": "만료",
+    "failed": "기기 정보를 읽지 못했습니다.",
+    "unpair": "이 기기 연결 해제",
+    "confirm": "이 기기의 연결을 해제할까요? 다시 보려면 Mac에서 새 코드를 받아야 합니다.",
+    "keep": "유지",
+    "disconnect": "연결 해제",
+    "unpairFailed": "연결을 해제하지 못했습니다. 연결을 확인하고 다시 시도하세요."
+  },
+  "pair": {
+    "open": "휴대전화에서 열기",
+    "close": "닫기",
+    "qr": "휴대전화 연결용 QR 코드",
+    "code": "또는 코드 입력",
+    "creating": "코드 만드는 중",
+    "expired": "코드가 만료되었습니다. 새 코드를 만드세요.",
+    "failed": "코드를 만들지 못했습니다. 다시 시도하세요.",
+    "newCode": "새 코드",
+    "left": "{{time}} 남음",
+    "step1": "휴대전화에서 이 컴퓨터와 같은 계정으로 Tailscale을 켜세요.",
+    "step2": "카메라로 코드를 스캔하고 링크를 누르세요.",
+    "step3": "iPhone에서는 공유를 누른 뒤 홈 화면에 추가를 선택하세요.",
+    "step4": "설치한 앱을 여세요. 코드를 요청하면 여기서 새 코드를 눌러 입력하세요.",
+    "done": "{{name}} 연결됨",
+    "doneHint": "이제 홈 화면에 추가할 수 있습니다. 설치한 앱이 코드를 다시 요청하면 여기서 새로 만드세요.",
+    "statusFailed": "서버 상태를 읽지 못했습니다."
+  },
+  "setup": {
+    "off": "휴대전화 보기가 꺼져 있음",
+    "noAddress": "켜져 있지만 휴대전화용 주소가 아직 없음",
+    "intro": "이 컴퓨터의 Agent Monitor 폴더에서 아래 명령을 실행하세요.",
+    "start": "실행 중인 Agent Monitor를 중지한 뒤 휴대전화 포트와 함께 다시 시작하세요:",
+    "address": "Tailscale 네트워크에 비공개 주소를 만드세요:"
+  },
+  "devices": {
+    "title": "연결된 기기",
+    "seen": "마지막 접속 {{time}}",
+    "until": "{{date}} 만료",
+    "removeName": "{{name}} 연결 해제",
+    "failed": "기기 연결을 해제하지 못했습니다. 다시 시도하세요."
+  },
+  "keys": {
+    "move": "이동",
+    "search": "검색",
+    "clear": "필터 해제"
+  }
+}

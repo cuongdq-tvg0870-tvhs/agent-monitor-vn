@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "label": "Điều hướng chính",
+    "sessions": "Phiên",
+    "projects": "Dự án",
+    "more": "Thêm"
+  },
+  "search": {
+    "open": "Tìm phiên",
+    "close": "Đóng tìm kiếm"
+  },
+  "list": {
+    "nothing": "Không có phiên nào đang chờ bạn."
+  },
+  "chat": {
+    "action": "Nhắn tin",
+    "label": "Nhắn tin cho phiên: {{title}}",
+    "title": "Mở phiên này trong Claude để nhắn tin",
+    "off": "Muốn nhắn tin từ đây, bật Remote Control cho phiên này trong app Claude trên Mac."
+  },
+  "answer": {
+    "question": "Đang chờ bạn",
+    "latest": "Trả lời mới nhất",
+    "sent": "Bạn vừa nhắn, chưa có trả lời",
+    "earlier": "Trước đó",
+    "older": "Tải thêm tin cũ",
+    "loadingOlder": "Đang tải tin cũ",
+    "loading": "Đang tải nội dung",
+    "failed": "Không tải được nội dung phiên này.",
+    "new": "Có tin mới",
+    "parent": "Thuộc phiên: {{title}}",
+    "short": "Chỉ trả lời"
+  },
+  "stale": {
+    "offline": "Mất kết nối. Dữ liệu lúc {{time}}",
+    "failed": "Chưa cập nhật được ({{error}}). Dữ liệu lúc {{time}}",
+    "working": "Đang chạy lúc {{time}}",
+    "retry": "Thử lại"
+  },
+  "offline": {
+    "title": "Không nối được tới máy tính",
+    "check": "Bạn kiểm giúp ba việc:",
+    "awake": "Mac đang mở, không ngủ",
+    "running": "Agent Monitor đang chạy trên Mac",
+    "tailscale": "Tailscale đang bật trên cả Mac và điện thoại",
+    "auto": "Có kết nối là trang tự tải lại dữ liệu."
+  },
+  "unpaired": {
+    "text": "Điện thoại này không còn được nối với máy tính. Tạo mã mới trên Mac rồi nhập lại.",
+    "action": "Nhập mã"
+  },
+  "install": {
+    "title": "Đưa Agent Monitor ra màn hình chính",
+    "ios1": "Chạm nút Chia sẻ của trình duyệt",
+    "ios2": "Chọn Thêm vào MH chính",
+    "action": "Cài app",
+    "again": "App vừa cài có thể hỏi mã lần nữa. Khi đó, tạo mã mới trên Mac rồi nhập.",
+    "close": "Đóng hướng dẫn cài"
+  },
+  "more": {
+    "pages": "Các trang khác",
+    "connection": "Kết nối",
+    "connecting": "Đang nối tới máy tính",
+    "connected": "Đã nối, cập nhật lúc {{time}}"
+  },
+  "device": {
+    "name": "Thiết bị này",
+    "expires": "Hết hạn",
+    "failed": "Chưa đọc được thông tin thiết bị.",
+    "unpair": "Ngắt máy này",
+    "confirm": "Ngắt máy này? Lần sau muốn xem, bạn phải lấy mã mới trên Mac.",
+    "keep": "Giữ lại",
+    "disconnect": "Ngắt",
+    "unpairFailed": "Chưa ngắt được. Kiểm tra kết nối rồi thử lại."
+  },
+  "pair": {
+    "open": "Mở trên điện thoại",
+    "close": "Đóng",
+    "qr": "Mã QR để nối điện thoại",
+    "code": "Hoặc nhập mã",
+    "creating": "Đang tạo mã",
+    "expired": "Mã đã hết hạn. Tạo mã mới để tiếp tục.",
+    "failed": "Chưa tạo được mã. Thử lại nhé.",
+    "newCode": "Tạo mã mới",
+    "left": "Còn {{time}}",
+    "step1": "Bật Tailscale trên điện thoại, cùng tài khoản với máy này.",
+    "step2": "Mở Camera, quét mã rồi chạm vào đường dẫn.",
+    "step3": "Trên iPhone: Chia sẻ, rồi Thêm vào MH chính.",
+    "step4": "Mở app vừa cài. Nếu app hỏi mã, bấm Tạo mã mới ở đây rồi nhập.",
+    "done": "Đã nối {{name}}",
+    "doneHint": "Giờ bạn có thể đưa trang ra màn hình chính. App vừa cài có thể hỏi mã lần nữa, khi đó tạo mã mới tại đây.",
+    "statusFailed": "Không đọc được trạng thái từ máy chủ."
+  },
+  "setup": {
+    "off": "Chưa bật xem trên điện thoại",
+    "noAddress": "Đã bật, nhưng chưa có địa chỉ cho điện thoại",
+    "intro": "Chạy lệnh dưới đây trong thư mục của Agent Monitor trên máy này.",
+    "start": "Dừng Agent Monitor đang chạy, rồi bật lại kèm cổng điện thoại:",
+    "address": "Tạo địa chỉ riêng trong mạng Tailscale của bạn:"
+  },
+  "devices": {
+    "title": "Thiết bị đã nối",
+    "seen": "Xem lần cuối {{time}}",
+    "until": "Hết hạn {{date}}",
+    "removeName": "Ngắt {{name}}",
+    "failed": "Chưa ngắt được thiết bị. Thử lại nhé."
+  },
+  "keys": {
+    "move": "chuyển phiên",
+    "search": "tìm",
+    "clear": "bỏ lọc"
+  }
+}
